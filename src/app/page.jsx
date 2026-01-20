@@ -116,13 +116,11 @@ export default function Home() {
               className="group bg-white overflow-hidden shadow-lg rounded-lg hover:shadow-xl transition-shadow duration-300 flex flex-col">
               {/* Image */}
               <div className="relative h-80 w-full bg-gray-200 overflow-hidden">
-                <Image
-                  src={item.imageUrl || "/placeholder.png"}
-                  alt={item.title || "Product Image"}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  sizes="(max-width: 640px) 100vw, 25vw"
-                />
+              {/* <img
+  src={item.imageUrl || "/images/placeholder.png"}
+  alt={item.title || "Product Image"}
+  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+/> */}
               </div>
 
               {/* Content */}
@@ -210,13 +208,14 @@ export default function Home() {
 
                   <div className="flex items-center">
                     <div className="w-14 h-14 rounded-full  flex items-center justify-center text-white font-bold text-xl mr-4">
-                      <Image
-                        src={t.avatar || "/images/default-avatar.png"}
-                        alt={t.name}
-                        width={80}
-                        height={80}
-                        className="rounded-full object-cover"
-                      />
+{/* <img
+  src={item.imageUrl || "/images/placeholder.png"}
+  alt={item.title || "Product Image"}
+  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+/> */}
+
+
+
                     </div>
                     <div>
                       <div>
@@ -257,16 +256,12 @@ export default function Home() {
 
                 <div className="flex items-center justify-center mb-6">
                   <div className="w-14 h-14 rounded-full  flex items-center justify-center text-white font-bold text-xl mr-3">
-                    <Image
-                      src={
-                        testimonials[activeTestimonial].avatar ||
-                        "/images/default-avatar.png"
-                      }
-                      alt={testimonials[activeTestimonial].name}
-                      width={80}
-                      height={80}
-                      className="rounded-full object-cover"
-                    />
+              {/* <img
+  src={item.imageUrl || "/images/placeholder.png"}
+  alt={item.title || "Product Image"}
+  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+/> */}
+
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">

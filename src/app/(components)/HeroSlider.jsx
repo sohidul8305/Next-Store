@@ -60,13 +60,13 @@ const HeroSlider = () => {
                   </div>
                   <div className="w-full md:w-1/2 flex justify-center">
                     <div className="w-full max-w-[50vh] h-[50vh] relative rounded-lg overflow-hidden border-4 border-indigo-500 shadow-2xl">
-                      <Image
+                      {/* <Image
                         src={slide.imageUrl}
                         alt={slide.title}
                         fill
                         className="object-cover transition-transform duration-4000 ease-in-out"
                         sizes="(max-width: 768px) 100vw, 50vh"
-                      />
+                      /> */}
                     </div>
                   </div>
                 </div>

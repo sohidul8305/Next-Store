@@ -1,19 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactCompiler: true,
-
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "**", 
-      },
-      {
-        protocol: "http",
-        hostname: "**", 
-      },
+    domains: [
+      "hk-portal-web.oss-cn-hongkong.aliyuncs.com",
+      "avatars.githubusercontent.com",
     ],
   },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
