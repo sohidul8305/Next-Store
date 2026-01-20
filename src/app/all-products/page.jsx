@@ -54,7 +54,7 @@ const Page = () => {
               Explore Our <span className="text-indigo-600">Collection</span>
             </h1>
             <p className="mt-3 max-w-2xl mx-auto text-xl text-gray-500 sm:mt-4">
-              Discover amazing products tailored just for you
+              Discover amazing products tailored just for you all 
             </p>
           </div>
 
